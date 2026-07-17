@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Symphany! 👋
 
-<!--
-**symphanydinkins/symphanydinkins** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub!
 
-Here are some ideas to get you started:
+I'm an Early College high school senior with a passion for cybersecurity and cloud security. This GitHub serves as a collection of my coursework, cybersecurity labs, networking projects, and other technical projects as I continue learning and growing in the technology field.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What You'll Find
+- 🛡️ Cybersecurity projects
+- 🌐 Networking labs
+- 💻 Hardware and IT projects
+- 📚 Class assignments and technical documentation
+
+I'm always looking for opportunities to expand my knowledge and improve my skills. Thanks for visiting!
+
+📧 Email: symphanydinkinss@gmail.com  
+🌐 Portfolio: https://portfolio-page-custo-tu4s.bolt.host
